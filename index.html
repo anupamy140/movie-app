@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>movie app</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">MovieApp</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#movies">Movies</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#subscribe">Subscribe</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Slider Section -->
+    <section class="hero-banner">
+        <div class="hero-slider">
+            <div class="slide active">
+                <img src="https://image.tmdb.org/t/p/original/8UlWHLMpgZm9bx6QYh0NFoq67TZ.jpg" alt="Wonder Woman 1984" />
+                <div class="slide-caption">
+                    <h1>Wonder Woman 1984</h1>
+                    <p>Action, Adventure, Fantasy</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://image.tmdb.org/t/p/original/qAZ0pzat24kLdO3o8ejmbLxyOac.jpg" alt="Black Widow" />
+                <div class="slide-caption">
+                    <h1>Black Widow</h1>
+                    <p>Action, Adventure, Thriller</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://image.tmdb.org/t/p/original/6KErczPBROQty7QoIsaa6wJYXZi.jpg" alt="Tom and jerry" />
+                <div class="slide-caption">
+                    <h1>Tom and jerry</h1>
+                    <p>Comedy, Crime</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Movie Listing Section -->
+    <section id="movies" class="movie-listing">
+        <!-- Movie cards will be dynamically inserted here -->
+        <div class="movie-card">
+            <img src="https://image.tmdb.org/t/p/w500/8UlWHLMpgZm9bx6QYh0NFoq67TZ.jpg" alt="Wonder Woman 1984" />
+            <h3>Wonder Woman 1984</h3>
+            <p>Action, Adventure, Fantasy</p>
+        </div>
+        <div class="movie-card">
+            <img src="https://image.tmdb.org/t/p/w500/qAZ0pzat24kLdO3o8ejmbLxyOac.jpg" alt="Black Widow" />
+            <h3>Black Widow</h3>
+            <p>Action, Adventure, Thriller</p>
+        </div>
+        <div class="movie-card">
+            <img src="https://image.tmdb.org/t/p/w500/6KErczPBROQty7QoIsaa6wJYXZi.jpg" alt="Cruella" />
+            <h3>tom and jerry</h3>
+            <p>Comedy, Crime</p>
+        </div>
+        <!-- Add more movie cards dynamically as needed -->
+    </section>
+
+    <section id="faq" class="faq-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-item">
+            <h3 class="faq-question1">What is MovieApp?</h3>
+            <p class="faq-answer1">MovieApp is a platform to discover and watch your favorite movies.</p>
+        </div>
+        <div class="faq-item">
+            <h3 class="faq-question1">How do I subscribe to the newsletter?</h3>
+            <p class="faq-answer1">Enter your email in the subscription form and click Subscribe. You'll receive updates about new movies and features.</p>
+        </div>
+        <div class="faq-item">
+            <h3 class="faq-question1">Is MovieApp free to use?</h3>
+            <p class="faq-answer1">Yes, MovieApp is free for browsing and discovering movies. Some premium features may require a subscription.</p>
+        </div>
+        <div class="faq-item">
+            <h3 class="faq-question1">Where does MovieApp get its movie data?</h3>
+            <p class="faq-answer1">MovieApp fetches movie data from public APIs such as TMDB for accurate and up-to-date information.</p>
+        </div>
+        <div class="faq-item">
+            <h3 class="faq-question1">Can I request a movie to be added?</h3>
+            <p class="faq-answer1">Yes! Use our contact form or email us to request movies you'd like to see on MovieApp.</p>
+        </div>
+    </section>
+
+    <section id="subscribe" class="subscription-form">
+        <h2>Subscribe to our Newsletter</h2>
+        <form id="emailForm">
+            <input type="email" placeholder="Enter your email" required />
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 MovieApp. All rights reserved.</p>
+        <nav>
+            <ul>
+                <li><a href="#privacy">Privacy Policy</a></li>
+                <li><a href="#terms">Terms of Service</a></li>
+            </ul>
+        </nav>
+    </footer>   
+</body>
+    <script src="script.js"></script>
+</html>
